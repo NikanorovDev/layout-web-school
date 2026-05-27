@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Школа веб-программирования</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Instrument+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">
+                    <div class="logo-icon">&lt;/&gt;</div>
+                    Школа веб<span>программирования</span>
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="#courses">Курсы</a></li>
+                    <li><a href="#how">Как это работает</a></li>
+                    <li><a href="#testimonials">Отзывы</a></li>
+                    <li><a href="#pricing">Цены</a></li>
+                </ul>
+
+                <div class="nav-cta">
+                    <a href="#" class="btn btn-ghost">Войти</a>
+                    <a href="#pricing" class="btn btn-primary">Начать →</a>
+                    <button class="hamburger" id="hamburger" aria-label="Menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#courses" onclick="closeMenu()">Курсы</a>
+        <a href="#how" onclick="closeMenu()">Как это работает</a>
+        <a href="#testimonials" onclick="closeMenu()">Отзывы</a>
+        <a href="#pricing" onclick="closeMenu()">Цены</a>
+        <a href="#pricing" class="btn btn-primary" onclick="closeMenu()">Начать →</a>
+    </div>
+
+
+    <main>
+
+
+        <section class="hero">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+
+            <div class="container">
+                <div class="hero-inner">
+
+
+                    <div class="hero-left">
+                        <div class="hero-badge reveal">
+                            <span class="tag">Идет набор — 12-я группа</span>
+                        </div>
+
+                        <h1 class="hero-title reveal">
+                            Научитесь строить<br>
+                            <span class="line-accent">Современные</span><br>
+                            <span class="line-dim">веб-приложения по-настоящему</span>
+                        </h1>
+
+                        <p class="hero-desc reveal">
+                            От нуля до разработчика полного стека. Практические проекты, наставничество экспертов и
+                            учебная программа, разработанная
+                            с учетом специфики отрасли, в которой вы действительно будете работать.
+                        </p>
+
+                        <div class="hero-actions reveal">
+                            <a href="#courses" class="btn btn-primary" style="font-size:15px;padding:13px 28px;">
+                                Изучите курсы →
+                            </a>
+                            <a href="#how" class="btn btn-ghost" style="font-size:15px;padding:13px 28px;">
+                                Как это работает
+                            </a>
+                        </div>
+
+                        <div class="hero-stats reveal">
+                            <div>
+                                <div class="stat-val" data-count="4200">0</div>
+                                <div class="stat-label">Выпускников трудоустроено</div>
+                            </div>
+                            <div>
+                                <div class="stat-val" data-count="96">0</div>
+                                <div class="stat-label" style="white-space:nowrap">% уровень занятости</div>
+                            </div>
+                            <div>
+                                <div class="stat-val" data-count="120">0</div>
+                                <div class="stat-label">Реализованных проектов</div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="hero-visual reveal">
+                        <div class="code-window">
+                            <div class="win-bar">
+                                <div class="win-dot"></div>
+                                <div class="win-dot"></div>
+                                <div class="win-dot"></div>
+                                <span class="win-title">index.js — твой перый код</span>
+                            </div>
+                            <div class="code-body" id="codeDisplay">
+                                <div><span class="ln">01</span><span class="cm">// Добро пожаловать в школу
+                                        веб-программирования 🚀</span></div>
+                                <div><span class="ln">02</span></div>
+                                <div><span class="ln">03</span><span class="kw">const </span><span
+                                        class="acc">student</span> = {</div>
+                                <div><span class="ln">04</span>&nbsp;&nbsp;name: <span class="str">"Вы"</span>,</div>
+                                <div><span class="ln">05</span>&nbsp;&nbsp;level: <span class="str">"начинающий"</span>,
+                                </div>
+                                <div><span class="ln">06</span>&nbsp;&nbsp;goal: <span class="str">"Full-Stack
+                                        Dev"</span></div>
+                                <div><span class="ln">07</span>};</div>
+                                <div><span class="ln">08</span></div>
+                                <div><span class="ln">09</span><span class="kw">async function </span><span
+                                        class="fn">enroll</span>(student) {</div>
+                                <div><span class="ln">10</span>&nbsp;&nbsp;<span class="kw">await </span><span
+                                        class="fn">learn</span>(<span class="str">"HTML, CSS, JS"</span>);</div>
+                                <div><span class="ln">11</span>&nbsp;&nbsp;<span class="kw">await </span><span
+                                        class="fn">master</span>(<span class="str">"React &amp; Node"</span>);</div>
+                                <div><span class="ln">12</span>&nbsp;&nbsp;<span class="kw">return </span><span
+                                        class="str">"Dream Job"</span>; <span class="cursor"></span></div>
+                                <div><span class="ln">13</span>}</div>
+                            </div>
+                        </div>
+
+                        <div class="float-badge">
+                            <div class="float-badge-icon">🎓</div>
+                            <div>
+                                <div class="float-badge-text">Сертификат</div>
+                                <div class="float-badge-sub">Full-Stack Developer</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <div class="marquee-wrap">
+            <div class="marquee-track">
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>HTML5 &amp; CSS3
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>JavaScript ES2024
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>React.js
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>Node.js
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>TypeScript
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>Next.js
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>PostgreSQL
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>REST APIs
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>Git &amp; GitHub
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>Tailwind CSS
+                </div>
+
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>HTML5 &amp; CSS3
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>JavaScript ES2024
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>React.js
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>Node.js
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>TypeScript
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>Next.js
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>PostgreSQL
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>REST APIs
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>Git &amp; GitHub
+                </div>
+                <div class="marquee-item">
+                    <div class="marquee-dot"></div>Tailwind CSS
+                </div>
+            </div>
+        </div>
+
+
+        <section class="section" id="courses">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="tag">Учебный план</span>
+                    <h2>Выберите свой<br>план обучения</h2>
+                    <p>Структурированные программы, которые позволят вам освоить основы и приобрести навыки, необходимые
+                        для практического
+                        применения, — в удобном для вас темпе.
+                    </p>
+                </div>
+
+                <div class="courses-grid stagger">
+
+                    <div class="course-card">
+                        <div class="course-icon" style="background:rgba(186,255,41,.1);">🌱</div>
+                        <span class="course-level level-beginner">Новичок</span>
+                        <div class="course-title">Основы веб-разработки</div>
+                        <div class="course-desc">Освойте HTML, CSS и основы JavaScript. Создайте свой первый настоящий
+                            веб-сайт с нуля.</div>
+                        <div class="course-meta">
+                            <span>📅 8 недель</span>
+                            <span>📂 12 проектов</span>
+                            <span>⏱ 6часов/неделю</span>
+                        </div>
+                    </div>
+
+
+                    <div class="course-card featured">
+                        <div class="course-icon" style="background:rgba(0,229,255,.1);">⚡</div>
+                        <span class="course-level level-intermediate">Средний</span>
+                        <div class="course-title">Мастерство JavaScript</div>
+                        <div class="course-desc">Подробное изучение современных возможностей JavaScript — async/await,
+                            модули, DOM, API и ES, функции, используемые в продакшене.</div>
+                        <div class="course-meta">
+                            <span>📅 10 недель</span>
+                            <span>📂 18 проектов</span>
+                            <span>⏱ 8часов/неделю</span>
+                        </div>
+                    </div>
+
+
+                    <div class="course-card">
+                        <div class="course-icon" style="background:rgba(97,218,251,.1);">⚛️</div>
+                        <span class="course-level level-intermediate">Средний</span>
+                        <div class="course-title">React &amp; Ecosystem</div>
+                        <div class="course-desc">Создавайте динамические пользовательские интерфейсы с помощью React,
+                            хуков, управления состоянием и
+                            наиболее часто используемых библиотек в экосистеме.</div>
+                        <div class="course-meta">
+                            <span>📅 10 недель</span>
+                            <span>📂 15 проектов</span>
+                            <span>⏱ 8часов/неделю</span>
+                        </div>
+                    </div>
+
+
+                    <div class="course-card">
+                        <div class="course-icon" style="background:rgba(255,60,172,.1);">🚀</div>
+                        <span class="course-level level-advanced">Продвинутый</span>
+                        <div class="course-title">Full-Stack with Node</div>
+                        <div class="course-desc">Создавайте и развертывайте полноценные веб-приложения на Express,
+                            используйте базы
+                            данных, аутентификацию, REST API и многое другое.</div>
+                        <div class="course-meta">
+                            <span>📅 12 недель</span>
+                            <span>📂 20 проектов</span>
+                            <span>⏱ 10часов/неделю</span>
+                        </div>
+                    </div>
+
+
+                    <div class="course-card">
+                        <div class="course-icon" style="background:rgba(250,200,50,.1);">🔷</div>
+                        <span class="course-level level-intermediate">Средний</span>
+                        <div class="course-title">TypeScript Pro</div>
+                        <div class="course-desc">Повысьте свой уровень владения JavaScript с помощью строгой типизации,
+                            обобщений, декораторов и
+                            реальных шаблонов TypeScript.</div>
+                        <div class="course-meta">
+                            <span>📅 6 недель</span>
+                            <span>📂 10 проектов</span>
+                            <span>⏱ 6часов/неделю</span>
+                        </div>
+                    </div>
+
+
+                    <div class="course-card">
+                        <div class="course-icon" style="background:rgba(186,255,41,.07);">🎨</div>
+                        <span class="course-level level-beginner">начинающий</span>
+                        <div class="course-title">UI/UX for Developers</div>
+                        <div class="course-desc">Принципы дизайна, рабочие процессы Figma и шаблоны адаптивного дизайна
+                            все, что должен знать каждый фронтенд-разработчик.</div>
+                        <div class="course-meta">
+                            <span>📅 5 недель</span>
+                            <span>📂 8 проектов</span>
+                            <span>⏱ 5часов/неделю</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section" id="how"
+            style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+            <div class="container">
+                <div class="section-head reveal" style="text-align:center;">
+                    <span class="tag">Процесс</span>
+                    <h2>Четыре шага к вашей<br>новой карьере</h2>
+                </div>
+
+                <div class="steps-grid stagger">
+                    <div class="step">
+                        <div class="step-num">01</div>
+                        <div class="step-title">Выбери трек</div>
+                        <div class="step-desc">Выберите учебный план, соответствующий твоему текущему уровню и целям.
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">02</div>
+                        <div class="step-title">Учись</div>
+                        <div class="step-desc">Каждый урок завершается реальным проектом — не игрушечными упражнениями,
+                            а настоящим кодом.
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">03</div>
+                        <div class="step-title">Получи наставничество</div>
+                        <div class="step-desc">Еженедельные онлайн-сессии с опытными инженерами, которые уже добились
+                            того, чего хотите достичь вы.
+
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">04</div>
+                        <div class="step-title">Устройся на работу мечты</div>
+                        <div class="step-desc">Поддержка в построении карьеры, анализ портфолио и знакомство с нашими
+                            партнерами по найму.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section testimonials-section" id="testimonials">
+            <div class="container">
+                <div class="section-head reveal" style="text-align:center;">
+                    <span class="tag">Отзывы</span>
+                    <h2>Отзывы от наших<br>выпускников</h2>
+                </div>
+
+                <div class="testi-grid stagger">
+                    <div class="testi-card">
+                        <div class="stars">★★★★★</div>
+                        <div class="testi-text">"Шесть месяцев назад я работал бариста. Сейчас я начинающий
+                            React-разработчик в стартапе.
+                            Учебная программа действительно актуальна для индустрии."</div>
+                        <div class="testi-author">
+                            <div class="testi-avatar" style="background:rgba(0,229,255,.15);color:var(--accent);">AK
+                            </div>
+                            <div>
+                                <div class="testi-name">Алина К.</div>
+                                <div class="testi-role">React Dev @ Vercel</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testi-card">
+                        <div class="stars">★★★★★</div>
+                        <div class="testi-text">"Проектный подход изменил мой подход к обучению. Я разработал 20
+                            реальных приложений и создал портфолио еще до окончания
+                            университета."</div>
+                        <div class="testi-author">
+                            <div class="testi-avatar" style="background:rgba(186,255,41,.15);color:var(--accent3);">MR
+                            </div>
+                            <div>
+                                <div class="testi-name">Марк Р.</div>
+                                <div class="testi-role">Full-Stack Dev @ Stripe</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testi-card">
+                        <div class="stars">★★★★★</div>
+                        <div class="testi-text">"Наставники — супер! Настоящие инженеры, а не просто
+                            преподаватели. Они
+                            дали мне честную обратную связь и помогли получить мою первую работу."</div>
+                        <div class="testi-author">
+                            <div class="testi-avatar" style="background:rgba(255,60,172,.15);color:var(--accent2);">SP
+                            </div>
+                            <div>
+                                <div class="testi-name">Александр Д.</div>
+                                <div class="testi-role">Frontend Dev @ Shopify</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section" id="pricing">
+            <div class="container">
+                <div class="section-head reveal" style="text-align:center;">
+                    <span class="tag">Практика</span>
+                    <h2>Инвестируйте в себя</h2>
+                    <p>Все тарифные планы включают пожизненный доступ. Без подписок. Заплатите один раз, учитесь всю
+                        жизнь.</p>
+                </div>
+
+                <div class="pricing-grid stagger">
+
+                    <div class="price-card">
+                        <div class="price-name">Начальный</div>
+                        <div class="price-desc">Идеально подходит для начинающих, изучающих веб-разработку.</div>
+                        <div class="price-amount"><sup>₽</sup>30K</div>
+                        <div class="price-period">Eдиновременная оплата</div>
+                        <ul class="price-features">
+                            <li>1 проект на ваш выбор</li>
+                            <li>все проекты и файлы</li>
+                            <li>Доступ к форуму сообщества</li>
+                            <li class="off">Онлайн-сессии наставничества</li>
+                            <li class="off">Поддрежка в карьерном треке</li>
+                            <li class="off">Сертификат</li>
+                        </ul>
+                        <a href="#" class="btn btn-ghost" style="width:100%;justify-content:center;">Get Starter</a>
+                    </div>
+
+
+                    <div class="price-card popular">
+                        <div class="popular-badge">САМЫЙ ПОПУЛЯРНЫЙ</div>
+                        <div class="price-name">Pro</div>
+                        <div class="price-desc">Для тех, кто серьезно настроен на обучение и хочет получить полноценный
+                            опыт.</div>
+                        <div class="price-amount" style="color:var(--accent);"><sup>₽</sup>70K</div>
+                        <div class="price-period">единовременная оплата</div>
+                        <ul class="price-features">
+                            <li>Разблокированы все 6 курсов</li>
+                            <li>Все файлы проекта и ресурсы</li>
+                            <li>Доступ к форуму сообщества</li>
+                            <li>8 онлайн-сессий с наставником</li>
+                            <li>Поддержка в карьере и рекомендации</li>
+                            <li>Подтвержденный сертификат</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary" style="width:100%;justify-content:center;">Получить доступ
+                            до Pro</a>
+                    </div>
+
+
+                    <div class="price-card">
+                        <div class="price-name">Команда</div>
+                        <div class="price-desc">Обучите всю свою команду или наймите наших выпускников.</div>
+                        <div class="price-amount">По запросу</div>
+                        <div class="price-period">Свяжитесь с нами</div>
+                        <ul class="price-features">
+                            <li>5+ мест — оптовые цены</li>
+                            <li>Выделенный менеджер по работе с клиентами</li>
+                            <li>Индивидуальные варианты обучения</li>
+                            <li>Неограниченное количество часов наставничества</li>
+                            <li>Приоритетный процесс найма</li>
+                            <li>Аналитическая панель команды</li>
+                        </ul>
+                        <a href="#" class="btn btn-ghost" style="width:100%;justify-content:center;">Свяжитесь с отделом
+                            продаж</a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section" style="padding-top:0;">
+            <div class="container">
+                <div class="cta-banner reveal">
+                    <span class="tag" style="margin-bottom:20px;">Limited seats — Cohort 12</span>
+                    <h2>Начните писать код,<br>который имеет значение.</h2>
+                    <p>Присоединяйтесь к более чем 4200 разработчикам, которые сменили профессию благодаря Школе
+                        веб-программирования.
+                    </p>
+                    <div class="cta-actions">
+                        <a href="#pricing" class="btn btn-primary" style="font-size:16px;padding:14px 32px;">Запишитесь
+                            прямо сейчас!→</a>
+                        <a href="#courses" class="btn btn-ghost" style="font-size:16px;padding:14px 32px;">Просмотреть
+                            Курсы</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo" style="font-size:16px;">
+                        <div class="logo-icon">&lt;/&gt;</div>
+                        Школа<span>веб-программирования</span>
+                    </a>
+                    <p>Современная школа для современного веба. Мы готовим разработчиков, которые создают то, чем люди
+                        действительно
+                        пользуются.</p>
+                    <div class="footer-socials">
+                        <a class="social-btn" href="#" aria-label="Twitter">𝕏</a>
+                        <a class="social-btn" href="#" aria-label="GitHub">⌥</a>
+                        <a class="social-btn" href="#" aria-label="YouTube">▷</a>
+                        <a class="social-btn" href="#" aria-label="Discord">◈</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Курсы</h4>
+                    <ul>
+                        <li><a href="#">Основы веб-разработки</a></li>
+                        <li><a href="#">Мастерство JavaScript</a></li>
+                        <li><a href="#">React и экосистема</a></li>
+                        <li><a href="#">Полный стек Node</a></li>
+                        <li><a href="#">TypeScript Pro</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Компания</h4>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Наставники</a></li>
+                        <li><a href="#">Блог</a></li>
+                        <li><a href="#">Карьера</a></li>
+                        <li><a href="#">Пресс-релиз</a></li>
+                    </ul>
+
+                    <div class="footer-col">
+                        <h4>Поддержка</h4>
+                        <ul>
+                            <li><a href="#">Часто задаваемые вопросы</a></li>
+                            <li><a href="#">Сообщество</a></li>
+                            <li><a href="#">Контакты</a></li>
+                            <li><a href="#">Политика конфиденциальности</a></li>
+                            <li><a href="#">Условия</a></li>
+                    </div>
+                </div>
+
+
+            </div>
+    </footer>
+</body>
+
+</html>
